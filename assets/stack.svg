@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="Professional Profile Capabilities">
+  <defs>
+        <linearGradient id="stack-hairline" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#247bff" stop-opacity="0.85"/>
+          <stop offset="50%" stop-color="#567394" stop-opacity="0.35"/>
+          <stop offset="100%" stop-color="#ff354f" stop-opacity="0.85"/>
+        </linearGradient>
+        <linearGradient id="stack-blue-btn" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#247bff"/>
+          <stop offset="100%" stop-color="#1251c4"/>
+        </linearGradient>
+        <linearGradient id="stack-name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="65%" stop-color="#dbeafe"/>
+          <stop offset="100%" stop-color="#60a5fa"/>
+        </linearGradient>
+        <radialGradient id="stack-blue-halo" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#247bff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#070b16" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="stack-red-halo" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#ff354f" stop-opacity="0.16"/>
+          <stop offset="100%" stop-color="#070b16" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="stack-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1" fill="#567394" fill-opacity="0.22"/>
+        </pattern>
+      </defs>
+  <style>
+    .disp { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+    .mono { font-family: 'IBM Plex Mono', monospace; }
+    @keyframes pulseRing { 0%, 100% { opacity: 0.75; } 50% { opacity: 0.3; } }
+    .ring-pulse { animation: pulseRing 4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .ring-pulse { animation: none; } }
+  </style>
+  <rect width="1200" height="680" rx="22" fill="#070b16"/>
+  <rect width="1200" height="680" rx="22" fill="url(#stack-dots)"/>
+  <ellipse cx="600" cy="210" rx="360" ry="180" fill="url(#stack-blue-halo)"/>
+  <ellipse cx="1050" cy="120" rx="240" ry="160" fill="url(#stack-red-halo)"/>
+
+  <!-- Header -->
+  <text x="48" y="64" class="mono" font-size="12" font-weight="600" fill="#247bff">03 / MY ENGINE ROOM</text>
+  <text x="48" y="114" class="disp" font-size="48" font-weight="800" fill="#ffffff">CORE CAPABILITIES.</text>
+  <text x="48" y="142" class="mono" font-size="12.5" fill="#94a3b8">Tools, methods, and domain expertise</text>
+
+  <!-- 3 Crimson Diagonal Slashes Top-Right -->
+  <g stroke="#ff354f" stroke-width="4" stroke-linecap="round">
+    <line x1="1100" y1="52" x2="1084" y2="88"/>
+    <line x1="1122" y1="52" x2="1106" y2="88"/>
+    <line x1="1144" y1="52" x2="1128" y2="88"/>
+  </g>
+
+  <!-- Centerpiece Monogram Badge -->
+  <g transform="translate(600, 212)">
+    <circle r="70" fill="none" stroke="#247bff" stroke-opacity="0.35" stroke-dasharray="6 6" class="ring-pulse"/>
+    <circle r="54" fill="#0d1528" stroke="url(#stack-hairline)" stroke-width="2"/>
+    <text y="12" text-anchor="middle" class="disp" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="2">PP</text>
+    <text y="96" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#22d3ee" letter-spacing="2">PRECISION &amp; SCALE</text>
+  </g>
+
+  <!-- 3 Capability Pillar Cards -->
+  
+    <rect x="48" y="336" width="352" height="252" rx="16" fill="#0d1528" fill-opacity="0.82" stroke="#567394" stroke-opacity="0.32"/>
+    <rect x="48" y="336" width="352" height="4" rx="2" fill="#247bff"/>
+    <text x="72" y="376" class="mono" font-size="11" font-weight="600" fill="#247bff">01 / PILLAR</text>
+    <text x="72" y="410" class="disp" font-size="28" font-weight="700" fill="#ffffff">STAKEHOLDER</text>
+    
+      <rect x="72" y="432" width="304" height="38" rx="10" fill="#070b16" stroke="#567394" stroke-opacity="0.28"/>
+      <circle cx="90" cy="451" r="4" fill="#247bff"/>
+      <text x="104" y="456" class="mono" font-size="12" fill="#e2e8f0">Stakeholder Communication</text>
+      <rect x="72" y="480" width="304" height="38" rx="10" fill="#070b16" stroke="#567394" stroke-opacity="0.28"/>
+      <circle cx="90" cy="499" r="4" fill="#247bff"/>
+      <text x="104" y="504" class="mono" font-size="12" fill="#e2e8f0">Stakeholder Management</text>
+      <rect x="72" y="528" width="304" height="38" rx="10" fill="#070b16" stroke="#567394" stroke-opacity="0.28"/>
+      <circle cx="90" cy="547" r="4" fill="#247bff"/>
+      <text x="104" y="552" class="mono" font-size="12" fill="#e2e8f0">Requirements Analysis</text>
+    <rect x="424" y="336" width="352" height="252" rx="16" fill="#0d1528" fill-opacity="0.82" stroke="#567394" stroke-opacity="0.32"/>
+    <rect x="424" y="336" width="352" height="4" rx="2" fill="#22d3ee"/>
+    <text x="448" y="376" class="mono" font-size="11" font-weight="600" fill="#22d3ee">02 / PILLAR</text>
+    <text x="448" y="410" class="disp" font-size="28" font-weight="700" fill="#ffffff">ANALYTICS</text>
+    
+      <rect x="448" y="432" width="304" height="38" rx="10" fill="#070b16" stroke="#567394" stroke-opacity="0.28"/>
+      <circle cx="466" cy="451" r="4" fill="#22d3ee"/>
+      <text x="480" y="456" class="mono" font-size="12" fill="#e2e8f0">Analytics</text>
+      <rect x="448" y="480" width="304" height="38" rx="10" fill="#070b16" stroke="#567394" stroke-opacity="0.28"/>
+      <circle cx="466" cy="499" r="4" fill="#22d3ee"/>
+      <text x="480" y="504" class="mono" font-size="12" fill="#e2e8f0">Workflow Analysis</text>
+      <rect x="448" y="528" width="304" height="38" rx="10" fill="#070b16" stroke="#567394" stroke-opacity="0.28"/>
+      <circle cx="466" cy="547" r="4" fill="#22d3ee"/>
+      <text x="480" y="552" class="mono" font-size="12" fill="#e2e8f0">Business Process Analysis</text>
+    <rect x="800" y="336" width="352" height="252" rx="16" fill="#0d1528" fill-opacity="0.82" stroke="#567394" stroke-opacity="0.32"/>
+    <rect x="800" y="336" width="352" height="4" rx="2" fill="#ff354f"/>
+    <text x="824" y="376" class="mono" font-size="11" font-weight="600" fill="#ff354f">03 / PILLAR</text>
+    <text x="824" y="410" class="disp" font-size="28" font-weight="700" fill="#ffffff">PROBLEM SOLVING</text>
+    
+      <rect x="824" y="432" width="304" height="38" rx="10" fill="#070b16" stroke="#567394" stroke-opacity="0.28"/>
+      <circle cx="842" cy="451" r="4" fill="#ff354f"/>
+      <text x="856" y="456" class="mono" font-size="12" fill="#e2e8f0">Problem Solving Skills</text>
+      <rect x="824" y="480" width="304" height="38" rx="10" fill="#070b16" stroke="#567394" stroke-opacity="0.28"/>
+      <circle cx="842" cy="499" r="4" fill="#ff354f"/>
+      <text x="856" y="504" class="mono" font-size="12" fill="#e2e8f0">HRMS Domain</text>
+      <rect x="824" y="528" width="304" height="38" rx="10" fill="#070b16" stroke="#567394" stroke-opacity="0.28"/>
+      <circle cx="842" cy="547" r="4" fill="#ff354f"/>
+      <text x="856" y="552" class="mono" font-size="12" fill="#e2e8f0">Process Improvement</text>
+
+  <!-- Bottom Monospace Ticker -->
+  <rect x="48" y="612" width="1104" height="42" rx="10" fill="#0d1528" fill-opacity="0.7" stroke="#567394" stroke-opacity="0.25"/>
+  <text x="600" y="638" text-anchor="middle" class="mono" font-size="11.5" fill="#94a3b8" letter-spacing="1.5">ASSOCIATE BUSINESS ANALYST / GLOBAL / INDEPENDENT</text>
+
+  <rect x="1" y="1" width="1198" height="678" rx="22" fill="none" stroke="url(#stack-hairline)" stroke-width="1.5"/>
+</svg>

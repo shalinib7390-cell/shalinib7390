@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="Professional Profile Accomplishments">
+  <defs>
+        <linearGradient id="built-hairline" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#247bff" stop-opacity="0.85"/>
+          <stop offset="50%" stop-color="#567394" stop-opacity="0.35"/>
+          <stop offset="100%" stop-color="#ff354f" stop-opacity="0.85"/>
+        </linearGradient>
+        <linearGradient id="built-blue-btn" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#247bff"/>
+          <stop offset="100%" stop-color="#1251c4"/>
+        </linearGradient>
+        <linearGradient id="built-name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="65%" stop-color="#dbeafe"/>
+          <stop offset="100%" stop-color="#60a5fa"/>
+        </linearGradient>
+        <radialGradient id="built-blue-halo" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#247bff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#070b16" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="built-red-halo" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#ff354f" stop-opacity="0.16"/>
+          <stop offset="100%" stop-color="#070b16" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="built-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1" fill="#567394" fill-opacity="0.22"/>
+        </pattern>
+      </defs>
+  <style>
+    .disp { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+    .mono { font-family: 'IBM Plex Mono', monospace; }
+    @keyframes floatCard { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+    .c1 { animation: floatCard 6s ease-in-out infinite; }
+    .c2 { animation: floatCard 6s ease-in-out 0.8s infinite; }
+    .c3 { animation: floatCard 6s ease-in-out 1.6s infinite; }
+    @media (prefers-reduced-motion: reduce) { .c1, .c2, .c3 { animation: none; } }
+  </style>
+  <rect width="1200" height="720" rx="22" fill="#070b16"/>
+  <rect width="1200" height="720" rx="22" fill="url(#built-dots)"/>
+  <ellipse cx="260" cy="480" rx="340" ry="220" fill="url(#built-blue-halo)"/>
+  <ellipse cx="960" cy="240" rx="300" ry="200" fill="url(#built-red-halo)"/>
+
+  <!-- Header -->
+  <text x="48" y="64" class="mono" font-size="12" font-weight="600" fill="#247bff">04 / THINGS I&apos;VE BUILT</text>
+  <text x="48" y="114" class="disp" font-size="48" font-weight="800" fill="#ffffff">IMPACT THAT SHIPPED.</text>
+  <text x="48" y="142" class="mono" font-size="12.5" fill="#94a3b8">Selected accomplishments from experience</text>
+
+  <g stroke="#ff354f" stroke-width="4" stroke-linecap="round">
+    <line x1="1100" y1="52" x2="1084" y2="88"/>
+    <line x1="1122" y1="52" x2="1106" y2="88"/>
+    <line x1="1144" y1="52" x2="1128" y2="88"/>
+  </g>
+
+  <!-- 3 Floating Tilted Showcase Cards -->
+  
+    <g class="c1">
+      <g transform="translate(224, 430) rotate(-2.5)">
+        <rect x="-166" y="-210" width="332" height="420" rx="20" fill="#0d1528" fill-opacity="0.92" stroke="#567394" stroke-opacity="0.38"/>
+        <rect x="-166" y="-210" width="332" height="6" rx="3" fill="#247bff"/>
+        <text x="-138" y="-164" class="mono" font-size="11" font-weight="600" fill="#247bff">01 / 03</text>
+        <text x="138" y="-164" text-anchor="end" class="mono" font-size="10" fill="#64748b">HRMS INITIATIVES</text>
+
+        <text x="-138" y="-102" class="disp" font-size="34" font-weight="800" fill="#ffffff">HRMS Analysis</text>
+        <text x="-138" y="-68" class="disp" font-size="22" font-weight="600" fill="#94a3b8">Workflows &amp; Payroll</text>
+
+        <rect x="-138" y="-26" width="276" height="118" rx="12" fill="#070b16" stroke="#567394" stroke-opacity="0.22"/>
+        <text x="-120" y="6" class="mono" font-size="11.5" fill="#cbd5e1">Analyzed workflows for employee</text>
+        <text x="-120" y="28" class="mono" font-size="11.5" fill="#94a3b8">records, payroll, attendance,</text>
+        <text x="-120" y="50" class="mono" font-size="11.5" fill="#64748b">leave &amp; appraisal processes.</text>
+
+        <rect x="-138" y="114" width="144" height="30" rx="8" fill="#247bff" fill-opacity="0.18"/>
+        <text x="-66" y="133" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#247bff">DOMAIN</text>
+
+        <line x1="-138" y1="166" x2="138" y2="166" stroke="#567394" stroke-opacity="0.25"/>
+        <text x="-138" y="192" class="mono" font-size="11" fill="#22d3ee">VERIFIED</text>
+        <text x="138" y="192" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#ffffff">VIEW →</text>
+      </g>
+    </g>
+    <g class="c2">
+      <g transform="translate(600, 430) rotate(0)">
+        <rect x="-166" y="-210" width="332" height="420" rx="20" fill="#0d1528" fill-opacity="0.92" stroke="#567394" stroke-opacity="0.38"/>
+        <rect x="-166" y="-210" width="332" height="6" rx="3" fill="#ff354f"/>
+        <text x="-138" y="-164" class="mono" font-size="11" font-weight="600" fill="#ff354f">02 / 03</text>
+        <text x="138" y="-164" text-anchor="end" class="mono" font-size="10" fill="#64748b">DOCUMENTATION</text>
+
+        <text x="-138" y="-102" class="disp" font-size="34" font-weight="800" fill="#ffffff">Project &amp; Docs</text>
+        <text x="-138" y="-68" class="disp" font-size="22" font-weight="600" fill="#94a3b8">Agile &amp; Waterfall</text>
+
+        <rect x="-138" y="-26" width="276" height="118" rx="12" fill="#070b16" stroke="#567394" stroke-opacity="0.22"/>
+        <text x="-120" y="6" class="mono" font-size="11.5" fill="#cbd5e1">Completed BA training covering</text>
+        <text x="-120" y="28" class="mono" font-size="11.5" fill="#94a3b8">BRD, FRD, user stories,</text>
+        <text x="-120" y="50" class="mono" font-size="11.5" fill="#64748b">use case diagrams &amp; UAT.</text>
+
+        <rect x="-138" y="114" width="144" height="30" rx="8" fill="#ff354f" fill-opacity="0.18"/>
+        <text x="-66" y="133" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#ff354f">AGILE / SCRUM</text>
+
+        <line x1="-138" y1="166" x2="138" y2="166" stroke="#567394" stroke-opacity="0.25"/>
+        <text x="-138" y="192" class="mono" font-size="11" fill="#22d3ee">VERIFIED</text>
+        <text x="138" y="192" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#ffffff">VIEW →</text>
+      </g>
+    </g>
+    <g class="c3">
+      <g transform="translate(976, 430) rotate(2.5)">
+        <rect x="-166" y="-210" width="332" height="420" rx="20" fill="#0d1528" fill-opacity="0.92" stroke="#567394" stroke-opacity="0.38"/>
+        <rect x="-166" y="-210" width="332" height="6" rx="3" fill="#247bff"/>
+        <text x="-138" y="-164" class="mono" font-size="11" font-weight="600" fill="#247bff">03 / 03</text>
+        <text x="138" y="-164" text-anchor="end" class="mono" font-size="10" fill="#64748b">PROCESS</text>
+
+        <text x="-138" y="-102" class="disp" font-size="34" font-weight="800" fill="#ffffff">Process Analysis</text>
+        <text x="-138" y="-68" class="disp" font-size="22" font-weight="600" fill="#94a3b8">Stakeholder Mgmt</text>
+
+        <rect x="-138" y="-26" width="276" height="118" rx="12" fill="#070b16" stroke="#567394" stroke-opacity="0.22"/>
+        <text x="-120" y="6" class="mono" font-size="11.5" fill="#cbd5e1">Collaborated with stakeholders</text>
+        <text x="-120" y="28" class="mono" font-size="11.5" fill="#94a3b8">to understand operational reqs</text>
+        <text x="-120" y="50" class="mono" font-size="11.5" fill="#64748b">&amp; drive process improvement.</text>
+
+        <rect x="-138" y="114" width="144" height="30" rx="8" fill="#247bff" fill-opacity="0.18"/>
+        <text x="-66" y="133" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#247bff">IMPROVEMENT</text>
+
+        <line x1="-138" y1="166" x2="138" y2="166" stroke="#567394" stroke-opacity="0.25"/>
+        <text x="-138" y="192" class="mono" font-size="11" fill="#22d3ee">VERIFIED</text>
+        <text x="138" y="192" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#ffffff">VIEW →</text>
+      </g>
+    </g>
+
+  <rect x="1" y="1" width="1198" height="718" rx="22" fill="none" stroke="url(#built-hairline)" stroke-width="1.5"/>
+</svg>
